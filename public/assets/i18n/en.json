@@ -1,0 +1,383 @@
+{
+  "brand": "Full Life Church",
+  "common": {
+    "visit": "Visit us",
+    "visitUs": "I want to visit",
+    "viewAll": "View all",
+    "search": "Search...",
+    "clear": "Clear",
+    "save": "Save",
+    "cancel": "Cancel",
+    "edit": "Edit",
+    "view": "View",
+    "back": "Back",
+    "yes": "Yes",
+    "no": "No",
+    "continue": "Continue",
+    "next": "Next",
+    "previous": "Previous",
+    "noResults": "No results found",
+    "theme": "Theme",
+    "required": "This field is required",
+    "minChars": "Minimum {{n}} characters",
+    "positive": "Enter a positive amount"
+  },
+  "nav": {
+    "events": "Events",
+    "cells": "Cell Groups",
+    "about": "About",
+    "contact": "Contact",
+    "login": "Sign in",
+    "dashboard": "Dashboard"
+  },
+  "footer": {
+    "tagline": "A community of faith, hope and love. Come be part of our family and grow with us.",
+    "privacy": "Privacy",
+    "rights": "All rights reserved.",
+    "docs": "Documents",
+    "help": "Help"
+  },
+  "weekDays": {
+    "dom": "Sunday",
+    "seg": "Monday",
+    "ter": "Tuesday",
+    "qua": "Wednesday",
+    "qui": "Thursday",
+    "sex": "Friday",
+    "sab": "Saturday"
+  },
+  "memberStatus": {
+    "membro": "Member",
+    "visitante": "Visitor",
+    "congregado": "Attendee"
+  },
+  "ministries": {
+    "louvor": "Worship",
+    "infantil": "Children",
+    "diaconia": "Diaconate",
+    "intercessao": "Intercession",
+    "midia": "Media",
+    "recepcao": "Welcome"
+  },
+  "eventType": {
+    "culto": "Service",
+    "reuniao": "Meeting",
+    "conferencia": "Conference",
+    "curso": "Course"
+  },
+  "offeringType": {
+    "dizimo": "Tithe",
+    "oferta": "Offering",
+    "missoes": "Missions"
+  },
+  "payment": {
+    "pix": "PIX",
+    "card": "Card",
+    "cash": "Cash",
+    "transfer": "Transfer"
+  },
+  "home": {
+    "badge": "Welcome to our home",
+    "heroTitle": "A place to belong, believe and grow",
+    "heroSubtitle": "We are a church committed to the gospel, fellowship and caring for people. Come and worship with us.",
+    "exploreEvents": "See agenda",
+    "servicesTitle": "Service times",
+    "servicesSubtitle": "Join us throughout the week.",
+    "eventsTitle": "Upcoming events",
+    "eventsSubtitle": "Check out the church schedule.",
+    "ministriesTitle": "Our ministries",
+    "ministriesSubtitle": "There is a place for you to serve and use your gifts.",
+    "ledBy": "Led by {{name}}",
+    "cellsTitle": "Find a cell group",
+    "cellsSubtitle": "Small groups meeting near you.",
+    "verse": "Love the Lord your God with all your heart, and love your neighbor as yourself.",
+    "verseRef": "Matthew 22:37-39",
+    "testimonialsTitle": "Transformed lives",
+    "testimonials": {
+      "t1": "I found in this church a family that prays with me and for me at all times.",
+      "t2": "Serving in the media ministry taught me that everything we do is for God's glory.",
+      "t3": "I arrived as a visitor and was welcomed with so much love that I now feel at home."
+    },
+    "ctaTitle": "Come visit us this Sunday",
+    "ctaSubtitle": "We have saved a special place for you and your family. It will be a joy to welcome you.",
+    "ctaVisit": "I want to visit",
+    "ctaMember": "Become a member",
+    "nextEvent": "Next: {{event}} — {{date}}"
+  },
+  "eventsPublic": {
+    "badge": "Church agenda",
+    "title": "Events & Services",
+    "subtitle": "Follow our schedule of services, conferences, courses and meetings.",
+    "all": "All",
+    "date": "Date and time",
+    "location": "Location",
+    "capacity": "Capacity",
+    "emptyTitle": "No events found",
+    "emptyDesc": "There are no upcoming events for this filter right now."
+  },
+  "cellsPublic": {
+    "badge": "Small groups",
+    "title": "Find a cell group",
+    "subtitle": "Our cell groups meet during the week in different regions. Find one near you.",
+    "searchPlaceholder": "Search by name, leader or address...",
+    "allRegions": "All regions",
+    "allDays": "All days",
+    "emptyTitle": "No cell group found",
+    "emptyDesc": "Try adjusting the search, region or day."
+  },
+  "cells": {
+    "leadBy": "Leader: {{name}}",
+    "leader": "Leader",
+    "meeting": "Meeting",
+    "region": "Region",
+    "address": "Address",
+    "membersLabel": "Members",
+    "membersCount": "{{count}} members"
+  },
+  "about": {
+    "title": "About the church",
+    "lead": "We are a Christian community that exists to glorify God, edify the saints and reach people with the love of Christ.",
+    "missionTitle": "Our mission",
+    "missionText": "To bring the gospel of Jesus Christ to all people, forming disciples committed to God and to their neighbor.",
+    "visionTitle": "Our vision",
+    "visionText": "To be a living, welcoming and transforming church that impacts families and the city for God's glory.",
+    "valuesTitle": "Our values",
+    "values": {
+      "faith": { "title": "Faith", "text": "We believe in God's Word as our rule of faith and practice." },
+      "love": { "title": "Love", "text": "We serve one another with the love we received from Christ." },
+      "community": { "title": "Fellowship", "text": "We live out our faith in community, side by side." },
+      "word": { "title": "Word", "text": "We value solid, continuous biblical teaching." }
+    },
+    "teamTitle": "Our leadership",
+    "roles": {
+      "seniorPastor": "Senior pastor",
+      "pastor": "Pastor",
+      "secretary": "Secretary",
+      "worship": "Worship leader"
+    },
+    "ctaTitle": "Be part of our family",
+    "ctaText": "Come and meet us and discover your place in the church."
+  },
+  "contact": {
+    "title": "Contact us",
+    "subtitle": "Have questions, want counseling or wish to become a member? Send a message.",
+    "email": "Email",
+    "phone": "Phone",
+    "address": "Address",
+    "name": "Name",
+    "emailLabel": "Email",
+    "subject": "Subject",
+    "message": "Message",
+    "send": "Send message",
+    "sent": "Message sent",
+    "success": "Message sent successfully!"
+  },
+  "auth": {
+    "loginTitle": "Access the dashboard",
+    "loginSubtitle": "Sign in to manage the church office.",
+    "loginSuccess": "Welcome back!",
+    "loginError": "Invalid email or password.",
+    "registerTitle": "Create account",
+    "registerSubtitle": "Sign up to start being part of it.",
+    "registerSuccess": "Account created successfully!",
+    "email": "Email",
+    "password": "Password",
+    "name": "Name",
+    "remember": "Remember me",
+    "forgot": "Forgot password?",
+    "loginCta": "Sign in",
+    "loggingIn": "Signing in...",
+    "registerCta": "Create account",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "demoTitle": "Demo account",
+    "demoHint": "Any email and password also work."
+  },
+  "appNav": {
+    "main": "Main",
+    "ministry": "Ministry",
+    "system": "System",
+    "dashboard": "Dashboard",
+    "members": "Members",
+    "cells": "Cell Groups",
+    "events": "Events & Services",
+    "finance": "Tithes & Offerings",
+    "schedules": "Rosters",
+    "settings": "Settings",
+    "logout": "Sign out",
+    "collapse": "Collapse",
+    "notifications": "Notifications",
+    "searchPlaceholder": "Search...",
+    "newMember": "New member",
+    "ctaTitle": "Grow the church",
+    "ctaDesc": "Register a new member",
+    "ctaAction": "New member"
+  },
+  "notifications": {
+    "newVisitor": "New visitor: {{name}}",
+    "newOffering": "New offering from {{name}}",
+    "birthday": "{{name}}'s birthday is this week"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "welcome": "Hi, {{name}}. Here's the church overview.",
+    "kpis": {
+      "activeMembers": "Active members",
+      "visitors": "Visitors this month",
+      "avgAttendance": "Avg attendance",
+      "monthOfferings": "Offerings this month"
+    },
+    "attendanceTitle": "Attendance over period",
+    "attendance": "Attendance",
+    "offeringsByTypeTitle": "Offerings by type",
+    "upcomingEvents": "Upcoming events",
+    "birthdays": "Birthdays this month",
+    "noBirthdays": "No birthdays this month."
+  },
+  "membersAdmin": {
+    "title": "Members",
+    "subtitle": "Manage members, visitors and attendees of the church.",
+    "new": "New member",
+    "created": "Member registered successfully!",
+    "searchPlaceholder": "Search by name or email...",
+    "allStatuses": "All statuses",
+    "allMinistries": "All ministries",
+    "allCells": "All cell groups",
+    "detailTitle": "Member profile",
+    "columns": {
+      "name": "Name",
+      "status": "Status",
+      "ministry": "Ministry",
+      "cell": "Cell group",
+      "since": "Member since"
+    },
+    "fields": {
+      "email": "Email",
+      "phone": "Phone",
+      "cell": "Cell group",
+      "baptized": "Baptized",
+      "since": "Member since",
+      "birthday": "Birthday",
+      "isBaptized": "Baptized in water"
+    },
+    "form": {
+      "name": "Full name",
+      "email": "Email",
+      "emailInvalid": "Invalid email",
+      "phone": "Phone",
+      "status": "Status",
+      "ministry": "Ministry",
+      "noMinistry": "No ministry",
+      "cell": "Cell group",
+      "noCell": "No cell group"
+    }
+  },
+  "cellsAdmin": {
+    "title": "Cell Groups",
+    "subtitle": "Track cell groups, leaders and meetings.",
+    "membersTitle": "Cell group members",
+    "noMembers": "No members linked to this cell group.",
+    "columns": {
+      "name": "Cell group",
+      "leader": "Leader",
+      "meeting": "Meeting",
+      "region": "Region",
+      "members": "Members"
+    }
+  },
+  "eventsAdmin": {
+    "title": "Events & Services",
+    "subtitle": "Manage the agenda and record service attendance.",
+    "register": "Attendance",
+    "registerTitle": "Record attendance",
+    "attendanceLabel": "Number of attendees",
+    "attendanceSaved": "Attendance recorded!",
+    "capacityHint": "Venue capacity: {{capacity}} people.",
+    "columns": {
+      "title": "Event",
+      "type": "Type",
+      "date": "Date",
+      "location": "Location",
+      "attendance": "Attendance"
+    }
+  },
+  "financeAdmin": {
+    "title": "Tithes & Offerings",
+    "subtitle": "Record and track the church contributions.",
+    "new": "New entry",
+    "created": "Entry recorded successfully!",
+    "searchPlaceholder": "Search by member...",
+    "allTypes": "All types",
+    "allPeriods": "All time",
+    "last30": "Last 30 days",
+    "last90": "Last 90 days",
+    "lastYear": "Last year",
+    "summaryTitle": "Period summary",
+    "byTypeTitle": "By type",
+    "columns": {
+      "member": "Member",
+      "type": "Type",
+      "amount": "Amount",
+      "method": "Method",
+      "date": "Date"
+    },
+    "form": {
+      "member": "Member",
+      "type": "Type",
+      "method": "Payment method",
+      "amount": "Amount"
+    }
+  },
+  "schedulesAdmin": {
+    "title": "Rosters",
+    "subtitle": "Organize volunteers by ministry and date.",
+    "searchPlaceholder": "Search volunteer, role or event...",
+    "allMinistries": "All ministries",
+    "confirmed": "Confirmed",
+    "pending": "Pending",
+    "toggle": "Toggle confirmation",
+    "markedConfirmed": "Volunteer confirmed.",
+    "markedPending": "Volunteer marked as pending.",
+    "emptyTitle": "No roster found",
+    "emptyDesc": "Try adjusting the ministry or search."
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Manage your profile, the church, ministries and preferences.",
+    "saved": "Changes saved!",
+    "changePhoto": "Change photo",
+    "name": "Name",
+    "email": "Email",
+    "darkMode": "Dark mode",
+    "darkModeDesc": "Use the dark theme in the dashboard.",
+    "churchName": "Church name",
+    "cnpj": "Tax ID",
+    "address": "Address",
+    "ledByLabel": "Leader: {{name}}",
+    "membersCount": "{{count}} members",
+    "tabs": {
+      "profile": "Profile",
+      "church": "Church",
+      "ministries": "Ministries",
+      "notifications": "Notifications"
+    },
+    "notif": {
+      "visitor": "Notify on each new visitor",
+      "birthday": "Remind me of birthdays",
+      "offering": "Notify on each new offering",
+      "report": "Weekly email summary"
+    }
+  },
+  "notFound": {
+    "title": "Page not found",
+    "desc": "The page you are looking for doesn't exist or has been moved.",
+    "home": "Back to home"
+  },
+  "cookie": {
+    "title": "We use cookies",
+    "desc": "We use cookies to improve your experience.",
+    "policy": "Privacy policy",
+    "accept": "Accept",
+    "decline": "Decline"
+  }
+}

@@ -1,0 +1,383 @@
+{
+  "brand": "Iglesia Vida Plena",
+  "common": {
+    "visit": "Visítanos",
+    "visitUs": "Quiero visitar",
+    "viewAll": "Ver todo",
+    "search": "Buscar...",
+    "clear": "Limpiar",
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "edit": "Editar",
+    "view": "Ver",
+    "back": "Volver",
+    "yes": "Sí",
+    "no": "No",
+    "continue": "Continuar",
+    "next": "Siguiente",
+    "previous": "Anterior",
+    "noResults": "No se encontraron resultados",
+    "theme": "Tema",
+    "required": "Campo obligatorio",
+    "minChars": "Mínimo {{n}} caracteres",
+    "positive": "Ingrese un valor positivo"
+  },
+  "nav": {
+    "events": "Eventos",
+    "cells": "Células",
+    "about": "Acerca de",
+    "contact": "Contacto",
+    "login": "Entrar",
+    "dashboard": "Panel"
+  },
+  "footer": {
+    "tagline": "Una comunidad de fe, esperanza y amor. Ven a ser parte de nuestra familia y crece con nosotros.",
+    "privacy": "Privacidad",
+    "rights": "Todos los derechos reservados.",
+    "docs": "Documentos",
+    "help": "Ayuda"
+  },
+  "weekDays": {
+    "dom": "Domingo",
+    "seg": "Lunes",
+    "ter": "Martes",
+    "qua": "Miércoles",
+    "qui": "Jueves",
+    "sex": "Viernes",
+    "sab": "Sábado"
+  },
+  "memberStatus": {
+    "membro": "Miembro",
+    "visitante": "Visitante",
+    "congregado": "Congregante"
+  },
+  "ministries": {
+    "louvor": "Alabanza",
+    "infantil": "Infantil",
+    "diaconia": "Diaconía",
+    "intercessao": "Intercesión",
+    "midia": "Medios",
+    "recepcao": "Recepción"
+  },
+  "eventType": {
+    "culto": "Culto",
+    "reuniao": "Reunión",
+    "conferencia": "Conferencia",
+    "curso": "Curso"
+  },
+  "offeringType": {
+    "dizimo": "Diezmo",
+    "oferta": "Ofrenda",
+    "missoes": "Misiones"
+  },
+  "payment": {
+    "pix": "PIX",
+    "card": "Tarjeta",
+    "cash": "Efectivo",
+    "transfer": "Transferencia"
+  },
+  "home": {
+    "badge": "Bienvenido a nuestra casa",
+    "heroTitle": "Un lugar para pertenecer, creer y crecer",
+    "heroSubtitle": "Somos una iglesia comprometida con el evangelio, la comunión y el cuidado de las personas. Ven a adorar con nosotros.",
+    "exploreEvents": "Ver agenda",
+    "servicesTitle": "Horarios de culto",
+    "servicesSubtitle": "Únete a nosotros durante la semana.",
+    "eventsTitle": "Próximos eventos",
+    "eventsSubtitle": "Consulta la programación de la iglesia.",
+    "ministriesTitle": "Nuestros ministerios",
+    "ministriesSubtitle": "Hay un lugar para que sirvas y uses tus dones.",
+    "ledBy": "Liderado por {{name}}",
+    "cellsTitle": "Encuentra una célula",
+    "cellsSubtitle": "Pequeños grupos que se reúnen cerca de ti.",
+    "verse": "Amarás al Señor tu Dios con todo tu corazón, y a tu prójimo como a ti mismo.",
+    "verseRef": "Mateo 22:37-39",
+    "testimonialsTitle": "Vidas transformadas",
+    "testimonials": {
+      "t1": "Encontré en esta iglesia una familia que ora conmigo y por mí en todo momento.",
+      "t2": "Servir en el ministerio de medios me enseñó que todo lo que hacemos es para la gloria de Dios.",
+      "t3": "Llegué como visitante y fui recibido con tanto amor que hoy me siento en casa."
+    },
+    "ctaTitle": "Ven a visitarnos este domingo",
+    "ctaSubtitle": "Hemos reservado un lugar especial para ti y tu familia. Será una alegría recibirlos.",
+    "ctaVisit": "Quiero visitar",
+    "ctaMember": "Hazte miembro",
+    "nextEvent": "Próximo: {{event}} — {{date}}"
+  },
+  "eventsPublic": {
+    "badge": "Agenda de la iglesia",
+    "title": "Eventos y Cultos",
+    "subtitle": "Sigue nuestra programación de cultos, conferencias, cursos y reuniones.",
+    "all": "Todos",
+    "date": "Fecha y hora",
+    "location": "Lugar",
+    "capacity": "Capacidad",
+    "emptyTitle": "No se encontraron eventos",
+    "emptyDesc": "No hay eventos próximos para este filtro por ahora."
+  },
+  "cellsPublic": {
+    "badge": "Grupos pequeños",
+    "title": "Encuentra una célula",
+    "subtitle": "Nuestras células se reúnen durante la semana en diferentes regiones. Encuentra una cerca de ti.",
+    "searchPlaceholder": "Buscar por nombre, líder o dirección...",
+    "allRegions": "Todas las regiones",
+    "allDays": "Todos los días",
+    "emptyTitle": "No se encontró ninguna célula",
+    "emptyDesc": "Intenta ajustar la búsqueda, la región o el día."
+  },
+  "cells": {
+    "leadBy": "Líder: {{name}}",
+    "leader": "Líder",
+    "meeting": "Encuentro",
+    "region": "Región",
+    "address": "Dirección",
+    "membersLabel": "Miembros",
+    "membersCount": "{{count}} miembros"
+  },
+  "about": {
+    "title": "Acerca de la iglesia",
+    "lead": "Somos una comunidad cristiana que existe para glorificar a Dios, edificar a los santos y alcanzar a las personas con el amor de Cristo.",
+    "missionTitle": "Nuestra misión",
+    "missionText": "Llevar el evangelio de Jesucristo a todas las personas, formando discípulos comprometidos con Dios y con el prójimo.",
+    "visionTitle": "Nuestra visión",
+    "visionText": "Ser una iglesia viva, acogedora y transformadora que impacte a las familias y a la ciudad para la gloria de Dios.",
+    "valuesTitle": "Nuestros valores",
+    "values": {
+      "faith": { "title": "Fe", "text": "Creemos en la Palabra de Dios como nuestra regla de fe y práctica." },
+      "love": { "title": "Amor", "text": "Nos servimos unos a otros con el amor que recibimos de Cristo." },
+      "community": { "title": "Comunión", "text": "Vivimos la fe en comunidad, lado a lado." },
+      "word": { "title": "Palabra", "text": "Valoramos la enseñanza bíblica sólida y continua." }
+    },
+    "teamTitle": "Nuestro liderazgo",
+    "roles": {
+      "seniorPastor": "Pastor presidente",
+      "pastor": "Pastora",
+      "secretary": "Secretaría",
+      "worship": "Líder de alabanza"
+    },
+    "ctaTitle": "Sé parte de nuestra familia",
+    "ctaText": "Ven a conocernos y descubre tu lugar en la iglesia."
+  },
+  "contact": {
+    "title": "Contáctanos",
+    "subtitle": "¿Tienes dudas, quieres consejería o deseas ser miembro? Envía un mensaje.",
+    "email": "Correo",
+    "phone": "Teléfono",
+    "address": "Dirección",
+    "name": "Nombre",
+    "emailLabel": "Correo",
+    "subject": "Asunto",
+    "message": "Mensaje",
+    "send": "Enviar mensaje",
+    "sent": "Mensaje enviado",
+    "success": "¡Mensaje enviado con éxito!"
+  },
+  "auth": {
+    "loginTitle": "Accede al panel",
+    "loginSubtitle": "Entra para gestionar la secretaría de la iglesia.",
+    "loginSuccess": "¡Bienvenido de nuevo!",
+    "loginError": "Correo o contraseña inválidos.",
+    "registerTitle": "Crear cuenta",
+    "registerSubtitle": "Regístrate para empezar a formar parte.",
+    "registerSuccess": "¡Cuenta creada con éxito!",
+    "email": "Correo",
+    "password": "Contraseña",
+    "name": "Nombre",
+    "remember": "Recordarme",
+    "forgot": "¿Olvidaste tu contraseña?",
+    "loginCta": "Entrar",
+    "loggingIn": "Entrando...",
+    "registerCta": "Crear cuenta",
+    "noAccount": "¿Aún no tienes cuenta?",
+    "hasAccount": "¿Ya tienes una cuenta?",
+    "demoTitle": "Cuenta de demostración",
+    "demoHint": "Cualquier correo y contraseña también funcionan."
+  },
+  "appNav": {
+    "main": "Principal",
+    "ministry": "Ministerio",
+    "system": "Sistema",
+    "dashboard": "Panel",
+    "members": "Miembros",
+    "cells": "Células",
+    "events": "Eventos y Cultos",
+    "finance": "Diezmos y Ofrendas",
+    "schedules": "Roster",
+    "settings": "Configuración",
+    "logout": "Salir",
+    "collapse": "Contraer",
+    "notifications": "Notificaciones",
+    "searchPlaceholder": "Buscar...",
+    "newMember": "Nuevo miembro",
+    "ctaTitle": "Haz crecer la iglesia",
+    "ctaDesc": "Registra un nuevo miembro",
+    "ctaAction": "Nuevo miembro"
+  },
+  "notifications": {
+    "newVisitor": "Nuevo visitante: {{name}}",
+    "newOffering": "Nueva ofrenda de {{name}}",
+    "birthday": "El cumpleaños de {{name}} es esta semana"
+  },
+  "dashboard": {
+    "title": "Panel",
+    "welcome": "Hola, {{name}}. Aquí está el panorama de la iglesia.",
+    "kpis": {
+      "activeMembers": "Miembros activos",
+      "visitors": "Visitantes del mes",
+      "avgAttendance": "Asistencia media",
+      "monthOfferings": "Recaudación del mes"
+    },
+    "attendanceTitle": "Asistencia por período",
+    "attendance": "Asistencia",
+    "offeringsByTypeTitle": "Ofrendas por tipo",
+    "upcomingEvents": "Próximos eventos",
+    "birthdays": "Cumpleañeros del mes",
+    "noBirthdays": "Ningún cumpleañero este mes."
+  },
+  "membersAdmin": {
+    "title": "Miembros",
+    "subtitle": "Gestiona miembros, visitantes y congregantes de la iglesia.",
+    "new": "Nuevo miembro",
+    "created": "¡Miembro registrado con éxito!",
+    "searchPlaceholder": "Buscar por nombre o correo...",
+    "allStatuses": "Todos los estados",
+    "allMinistries": "Todos los ministerios",
+    "allCells": "Todas las células",
+    "detailTitle": "Ficha del miembro",
+    "columns": {
+      "name": "Nombre",
+      "status": "Estado",
+      "ministry": "Ministerio",
+      "cell": "Célula",
+      "since": "Miembro desde"
+    },
+    "fields": {
+      "email": "Correo",
+      "phone": "Teléfono",
+      "cell": "Célula",
+      "baptized": "Bautizado",
+      "since": "Miembro desde",
+      "birthday": "Cumpleaños",
+      "isBaptized": "Bautizado en las aguas"
+    },
+    "form": {
+      "name": "Nombre completo",
+      "email": "Correo",
+      "emailInvalid": "Correo inválido",
+      "phone": "Teléfono",
+      "status": "Estado",
+      "ministry": "Ministerio",
+      "noMinistry": "Sin ministerio",
+      "cell": "Célula",
+      "noCell": "Sin célula"
+    }
+  },
+  "cellsAdmin": {
+    "title": "Células",
+    "subtitle": "Sigue las células, líderes y encuentros.",
+    "membersTitle": "Miembros de la célula",
+    "noMembers": "Ningún miembro vinculado a esta célula.",
+    "columns": {
+      "name": "Célula",
+      "leader": "Líder",
+      "meeting": "Encuentro",
+      "region": "Región",
+      "members": "Miembros"
+    }
+  },
+  "eventsAdmin": {
+    "title": "Eventos y Cultos",
+    "subtitle": "Gestiona la agenda y registra la asistencia de los cultos.",
+    "register": "Asistencia",
+    "registerTitle": "Registrar asistencia",
+    "attendanceLabel": "Número de asistentes",
+    "attendanceSaved": "¡Asistencia registrada!",
+    "capacityHint": "Capacidad del lugar: {{capacity}} personas.",
+    "columns": {
+      "title": "Evento",
+      "type": "Tipo",
+      "date": "Fecha",
+      "location": "Lugar",
+      "attendance": "Asistencia"
+    }
+  },
+  "financeAdmin": {
+    "title": "Diezmos y Ofrendas",
+    "subtitle": "Registra y sigue las contribuciones de la iglesia.",
+    "new": "Nuevo registro",
+    "created": "¡Registro guardado con éxito!",
+    "searchPlaceholder": "Buscar por miembro...",
+    "allTypes": "Todos los tipos",
+    "allPeriods": "Todo el período",
+    "last30": "Últimos 30 días",
+    "last90": "Últimos 90 días",
+    "lastYear": "Último año",
+    "summaryTitle": "Resumen del período",
+    "byTypeTitle": "Por tipo",
+    "columns": {
+      "member": "Miembro",
+      "type": "Tipo",
+      "amount": "Valor",
+      "method": "Forma",
+      "date": "Fecha"
+    },
+    "form": {
+      "member": "Miembro",
+      "type": "Tipo",
+      "method": "Forma de pago",
+      "amount": "Valor"
+    }
+  },
+  "schedulesAdmin": {
+    "title": "Roster",
+    "subtitle": "Organiza a los voluntarios por ministerio y fecha.",
+    "searchPlaceholder": "Buscar voluntario, función o evento...",
+    "allMinistries": "Todos los ministerios",
+    "confirmed": "Confirmado",
+    "pending": "Pendiente",
+    "toggle": "Alternar confirmación",
+    "markedConfirmed": "Voluntario confirmado.",
+    "markedPending": "Voluntario marcado como pendiente.",
+    "emptyTitle": "No se encontró ningún roster",
+    "emptyDesc": "Intenta ajustar el ministerio o la búsqueda."
+  },
+  "settings": {
+    "title": "Configuración",
+    "subtitle": "Gestiona tu perfil, la iglesia, los ministerios y las preferencias.",
+    "saved": "¡Cambios guardados!",
+    "changePhoto": "Cambiar foto",
+    "name": "Nombre",
+    "email": "Correo",
+    "darkMode": "Modo oscuro",
+    "darkModeDesc": "Usa el tema oscuro en el panel.",
+    "churchName": "Nombre de la iglesia",
+    "cnpj": "RUC / NIF",
+    "address": "Dirección",
+    "ledByLabel": "Líder: {{name}}",
+    "membersCount": "{{count}} miembros",
+    "tabs": {
+      "profile": "Perfil",
+      "church": "Iglesia",
+      "ministries": "Ministerios",
+      "notifications": "Notificaciones"
+    },
+    "notif": {
+      "visitor": "Avisar de cada nuevo visitante",
+      "birthday": "Recordarme los cumpleaños",
+      "offering": "Avisar de cada nueva ofrenda",
+      "report": "Resumen semanal por correo"
+    }
+  },
+  "notFound": {
+    "title": "Página no encontrada",
+    "desc": "La página que buscas no existe o ha sido movida.",
+    "home": "Volver al inicio"
+  },
+  "cookie": {
+    "title": "Usamos cookies",
+    "desc": "Usamos cookies para mejorar tu experiencia.",
+    "policy": "Política de privacidad",
+    "accept": "Aceptar",
+    "decline": "Rechazar"
+  }
+}
